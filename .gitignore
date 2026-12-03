@@ -77,3 +77,5 @@ encoder/images/*.png
 .ruff_cache/
 experiments/*/.venv/
 experiments/*/third_party/
+
+video/
