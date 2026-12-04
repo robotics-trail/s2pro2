@@ -8,6 +8,8 @@
 connectivity that places the node boundaries, and the map with its loop closures, drawn at reference
 positions. Click the animation for the [full-quality MP4](assets/readme/freiburg_a.mp4).*
 
+**Video:** [S2PRO2 presentation on YouTube](https://youtu.be/JpFA7ylse1s)
+
 ## The problem
 
 A topological map describes an environment as places and the connections between them. Building
