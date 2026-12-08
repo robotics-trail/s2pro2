@@ -12,8 +12,8 @@ set -euo pipefail
 REPO=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
 HERE=$REPO/experiments/manuscript_gpu
 export DATA_ROOT=${DATA_ROOT:-$REPO/encoder}
-ANYLOC_OUT=${ANYLOC_OUT:-$REPO/vts_devcontainer/vts_ws/output/anyloc_published}
-OUT=${OUT:-$REPO/vts_devcontainer/vts_ws/output/manuscript_gpu}
+ANYLOC_OUT=${ANYLOC_OUT:-$REPO/output/anyloc_published}
+OUT=${OUT:-$REPO/output/manuscript_gpu}
 JOBS=${JOBS:-6}
 FROZEN_CODE=072a6f49f4eef5dadc979bb5d02b723bf6d2247e
 FROZEN_FILES=(

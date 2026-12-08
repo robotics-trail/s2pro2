@@ -62,7 +62,6 @@ direction, where a forward camera cannot confirm the place. Every number comes f
 │   │   ├── historical_src/      The mapper evaluated in the paper
 │   │   └── ...                  Dataset downloads, descriptor extraction, AnyLoc baselines
 ├── assets/readme/               Figures and video of this README
-├── vts_devcontainer/            Ongoing multi-session work and ROS 2 packages (see below)
 └── encoder/                     Datasets, downloaded by the runners (ignored by Git)
 ```
 
@@ -117,7 +116,7 @@ work, so it can be relaunched after an interruption. Run them from the repositor
 
 The summaries are written to `experiments/manuscript_gpu/results/` (`summary.md` and
 `test_summary.md`). The maps of each traversal are saved under
-`vts_devcontainer/vts_ws/output/manuscript_gpu/replay/<traversal>/topo_debiased/`.
+`output/manuscript_gpu/replay/<traversal>/topo_debiased/`.
 
 ## Datasets
 
@@ -128,12 +127,6 @@ with their authors.
   laboratories in Freiburg, Saarbrücken and Ljubljana.
 - [CID-SIMS](https://doi.org/10.57760/sciencedb.ai.00003): the Complex Indoor Dataset with
   Semantic Information and Multi-Sensor Data, with apartments and office floors.
-
-## Ongoing work
-
-[`vts_devcontainer/`](vts_devcontainer/README.md) holds a later rewrite of the engine for
-multi-session mapping, with a command line and ROS 2 packages. It does not produce the numbers of
-the paper.
 
 ## Citation
 

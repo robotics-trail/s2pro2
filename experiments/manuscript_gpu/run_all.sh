@@ -12,8 +12,8 @@ set -euo pipefail
 REPO=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
 HERE=$REPO/experiments/manuscript_gpu
 export DATA_ROOT=${DATA_ROOT:-$REPO/encoder}
-ANYLOC_OUT=${ANYLOC_OUT:-$REPO/vts_devcontainer/vts_ws/output/anyloc_published}
-OUT=${OUT:-$REPO/vts_devcontainer/vts_ws/output/manuscript_gpu}
+ANYLOC_OUT=${ANYLOC_OUT:-$REPO/output/anyloc_published}
+OUT=${OUT:-$REPO/output/manuscript_gpu}
 JOBS=${JOBS:-6}
 export PATH=$HOME/.local/bin:$PATH
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 HF_HUB_DISABLE_TELEMETRY=1

@@ -20,7 +20,7 @@ import numpy as np
 from common import DEV, HERE, REPO, frames
 from vts_core.descriptor_cache import DescriptorCache
 
-OUTPUT = REPO / "vts_devcontainer/vts_ws/output"
+OUTPUT = REPO / "output"
 IDENTITY = json.loads((OUTPUT / "dino_v2_v3_controlled_2026_09_27/offline_summary.json").read_text())[
     "protocol"]["encoder_identities"]["v2"]
 

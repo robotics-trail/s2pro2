@@ -12,8 +12,8 @@ set -euo pipefail
 REPO=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
 HERE=$REPO/experiments/manuscript_gpu
 export DATA_ROOT=${DATA_ROOT:-$REPO/encoder}
-ANYLOC_OUT=${ANYLOC_OUT:-$REPO/vts_devcontainer/vts_ws/output/anyloc_published}
-OUT=${OUT:-$REPO/vts_devcontainer/vts_ws/output/manuscript_gpu}
+ANYLOC_OUT=${ANYLOC_OUT:-$REPO/output/anyloc_published}
+OUT=${OUT:-$REPO/output/manuscript_gpu}
 PROFILES=${PROFILES:-readme journal web}
 SEQUENCES=${SEQUENCES:-freiburg_a cid_sims_apartment3_1}
 export PATH=$HOME/.local/bin:$PATH

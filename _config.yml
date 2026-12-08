@@ -9,4 +9,3 @@ theme: jekyll-theme-primer
 # containers and experiment rigs out of the generated pages.
 exclude:
   - encoder/
-  - vts_devcontainer/

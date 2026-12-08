@@ -16,14 +16,14 @@
 #   tail -f anyloc_published.log
 # Re-running resumes: finished descriptors and replays are skipped.
 #
-# Environment: DATA_ROOT (default <repo>/encoder), OUT (default <repo>/vts_devcontainer/vts_ws/output/anyloc_published),
+# Environment: DATA_ROOT (default <repo>/encoder), OUT (default <repo>/output/anyloc_published),
 # JOBS (replay processes, 6), BATCH (ViT-G batch, 4), RUN_HELDOUT (0), DL_PARALLEL (4).
 set -euo pipefail
 
 REPO=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
 HERE=$REPO/experiments/anyloc_published
 export DATA_ROOT=${DATA_ROOT:-$REPO/encoder}
-OUT=${OUT:-$REPO/vts_devcontainer/vts_ws/output/anyloc_published}
+OUT=${OUT:-$REPO/output/anyloc_published}
 JOBS=${JOBS:-6}
 BATCH=${BATCH:-4}
 RUN_HELDOUT=${RUN_HELDOUT:-0}
