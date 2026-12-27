@@ -130,8 +130,8 @@ with their authors.
 
 ## Citation
 
-The accompanying paper will soon be submitted for publication. Until it is published, please cite the software with the
-metadata in [`CITATION.cff`](CITATION.cff).
+The accompanying paper has been submitted to *Robotics and Autonomous Systems*. Until it is published,
+please cite the software with the metadata in [`CITATION.cff`](CITATION.cff).
 
 ## License
 
